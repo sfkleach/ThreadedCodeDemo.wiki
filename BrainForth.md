@@ -49,12 +49,12 @@ And here's how to add the top two numbers on the stack:
 
 And we can also define literal constants. This pushes 42 on the stack. Note that sequences such as <> are guaranteed to be eliminated by the compiler.
 ```
-:42 $>$< >+++++++[<++++++>] <? ## ;
+:42 $>$< >+++++++[<++++++>-] <? ## ;
 ```
 
 And here's another to push 10 onto the stack:
 ```
-:10 $>$< >+++++[<++>] <? ## ;
+:10 $>$< >+++++[<++>-] <? ## ;
 ```
 
 So this is a way of printing 3 asterisks followed by a newline:
