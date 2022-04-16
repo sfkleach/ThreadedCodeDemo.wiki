@@ -55,6 +55,8 @@ And we can also define literal constants. This pushes 42 on the stack. Note that
 And here's another to push 10 onto the stack:
 ```
 :10 $>$< >+++++[<++>-] <? ## ;
+(Alternatively ...)
+:10 $ ++++++++++ ? # ;
 ```
 
 So this is a way of printing 3 asterisks followed by a newline:
