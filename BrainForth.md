@@ -2,6 +2,19 @@ An unholy cross between Brainf*ck and Forth.
 
 # Overview
 
+The BrainForth demo continues the evolution of the threaded-code toolchain by separating out the tokeniser as a completely separate tool and enriching the abstract machine with a simplified data-stack, call-stack and runtime dictionary.
+
+To experiment with it, you will need to make the tools brainforth_tokeniser, brainforth_compiler and brainforth_runner. The first two are pure filters, so you use them as shown below. Because this is just a demo, the tools are not installed into your local system!
+
+```sh
+% cat star3.bfth | ./brainforth_tokeniser | ./brainforth_compiler > star3.bfth.json
+% ./brainforth_runner star3.bfth.json
+***
+%
+```
+
+# Details
+
 This adds the following operators to the base Brainf*ck language:
 
 - `?`    push the value at the current location onto the value stack
